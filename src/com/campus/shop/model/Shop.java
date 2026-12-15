@@ -6,13 +6,13 @@ public class Shop {
     Product[] items;
     int count;
 
-    Shop(String name) {
+    public Shop(String name) {
         this.name = name;
         this.items = new Product[5];
         this.count = 0;
     }
 
-    boolean addProduct(Product p) {
+    public boolean addProduct(Product p) {
         if (count >= items.length) {
             return false;
         }
@@ -44,7 +44,7 @@ public class Shop {
         }
     }
 
-    void printSummary() {
+    public void printSummary() {
         System.out.println("Shop: " + name + " (" + count + " products)");
         System.out.println("Total stock value: " + totalStockValue() + " THB");
     }
