@@ -1,4 +1,6 @@
 // Lab 3 - Task 1: move this file to src/com/campus/shop/model/
+package com.campus.shop.model;
+
 public class Product {
     String code;
     String name;
